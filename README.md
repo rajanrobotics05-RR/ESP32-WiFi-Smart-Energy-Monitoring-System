@@ -127,4 +127,6 @@ Applications
 - Educational IoT demonstrations
 - Energy awareness projects
 
+![ESP32 Smart Energy Monitoring System - Rajan Robotics](ESP32_Smart_Energy_Monitor_Rajan_Robotics.png)
+
 Rajan Robotics – Vision to Reality!
